@@ -4,16 +4,16 @@
     "url": "https://forums.sgi.sh",
     "icon": "https://icons.duckduckgo.com/ip3/forums.sgi.sh.ico",
     "slug": "sgug-forums",
-    "status": "down",
-    "uptime": "97.83%",
-    "uptimeDay": "90.26%",
-    "uptimeWeek": "98.61%",
-    "uptimeMonth": "99.68%",
-    "uptimeYear": "97.01%",
+    "status": "up",
+    "uptime": "97.82%",
+    "uptimeDay": "82.31%",
+    "uptimeWeek": "97.47%",
+    "uptimeMonth": "99.42%",
+    "uptimeYear": "96.99%",
     "time": 588,
-    "timeDay": 888,
-    "timeWeek": 817,
-    "timeMonth": 807,
+    "timeDay": 828,
+    "timeWeek": 807,
+    "timeMonth": 804,
     "timeYear": 588,
     "dailyMinutesDown": {
       "2026-02-11": 558,
@@ -39,7 +39,7 @@
       "2026-07-24": 104,
       "2026-09-27": 81,
       "2026-11-07": 27,
-      "2026-12-20": 140
+      "2026-12-20": 255
     }
   },
   {
